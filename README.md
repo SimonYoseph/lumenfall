@@ -3,7 +3,7 @@
 A self-contained browser sci-fi action adventure prototype. No build step, framework, external assets, analytics, or network requests are required.
 
 ## Run
-Open `index.html` in a modern desktop browser, or serve this folder locally:
+Download and Open `index.html` in a modern desktop browser, or serve this folder locally:
 
 ```bash
 python3 -m http.server 8000
